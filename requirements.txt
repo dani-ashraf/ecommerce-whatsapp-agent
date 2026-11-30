@@ -1,0 +1,13 @@
+# Backend
+fastapi
+uvicorn
+sqlalchemy==2.0.36
+pydantic
+
+# Agent / tools
+google-genai
+requests
+python-dotenv
+
+# WhatsApp gateway
+neonize
